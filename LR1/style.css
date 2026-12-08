@@ -1,0 +1,69 @@
+/* Общие настройки страницы */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #253247;
+    background: #f4f6fa;
+}
+.container { width: 90%; max-width: 1080px; margin: 0 auto; }
+a { color: #1f4f91; text-underline-offset: 4px; }
+a:hover { color: #123463; }
+a:focus-visible { outline: 3px solid #3278d6; outline-offset: 5px; }
+
+/* Шапка и навигация */
+header { background: #fff; border-bottom: 1px solid #dce2ec; }
+.header-content { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; }
+.logo { font-size: 20px; font-weight: 700; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 24px; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+/* Основные разделы */
+section { padding: 44px 0; border-bottom: 1px solid #dce2ec; scroll-margin-top: 20px; }
+section:last-child { border: none; }
+.about { display: flex; align-items: center; gap: 44px; padding: 56px 0; }
+.about > div { flex: 1; }
+.subtitle { color: #1f4f91; font-weight: 500; margin: 0; }
+h1 { font-size: 42px; line-height: 1.15; margin: 14px 0 22px; color: #18273f; }
+h2 { font-size: 28px; line-height: 1.3; margin: 0 0 18px; color: #18273f; }
+h3 { font-size: 19px; margin: 0 0 10px; }
+p { margin: 0 0 16px; }
+figure { flex: 1; margin: 0; min-width: 0; }
+figure img { display: block; width: 100%; height: 310px; object-fit: cover; border-radius: 8px; }
+figcaption { margin-top: 8px; font-size: 13px; color: #526076; }
+.button { display: inline-block; padding: 10px 20px; margin-top: 6px; border-radius: 5px; background: #1f4f91; color: #fff; text-decoration: none; }
+.button:hover { background: #163c72; color: #fff; }
+
+/* Таблица */
+table { width: 100%; border-collapse: collapse; background: #fff; margin-top: 24px; }
+caption { text-align: left; margin-bottom: 10px; font-weight: 500; }
+th, td { padding: 14px 18px; border: 1px solid #dce2ec; text-align: left; }
+thead { background: #1f4f91; color: #fff; }
+tbody th { width: 25%; font-weight: 500; }
+tbody tr:nth-child(even) { background: #edf2f8; }
+.hobbies { display: flex; gap: 28px; }
+.hobbies article { flex: 1; }
+.hobbies p { margin-bottom: 0; }
+
+/* Подвал */
+footer { background: #18273f; color: #fff; margin-top: 12px; }
+.footer-content { display: flex; justify-content: space-between; gap: 16px; padding: 24px 0; }
+footer p { margin: 0; }
+footer a { color: #d5e4ff; }
+footer a:hover { color: #fff; }
+
+/* На небольшом экране блоки располагаются друг под другом */
+@media (max-width: 700px) {
+    .header-content, .about, .hobbies, .footer-content { flex-direction: column; align-items: stretch; }
+    .header-content { gap: 12px; }
+    nav { gap: 18px; }
+    .about { gap: 28px; padding: 34px 0; }
+    h1 { font-size: 34px; }
+    h2 { font-size: 25px; }
+    figure img { height: 240px; }
+    section { padding: 30px 0; }
+    th, td { padding: 10px; overflow-wrap: anywhere; }
+}
