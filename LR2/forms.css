@@ -1,0 +1,55 @@
+/* Общий вид форм */
+.feedback-main { padding-top: 40px; padding-bottom: 40px; }
+.form-card { background: #fff; padding: 32px; border: 1px solid #dce2ec; border-radius: 10px; box-shadow: 0 6px 24px rgba(24, 39, 63, 0.07); }
+.feedback-card { max-width: 680px; margin: 0 auto; }
+.form-card h1 { font-size: 30px; margin: 0 0 10px; }
+.form-description { color: #526076; margin-bottom: 26px; }
+.field { margin-bottom: 20px; }
+.field > label { display: block; font-weight: 500; margin-bottom: 7px; }
+input, select, textarea, button { font: inherit; }
+input[type="text"], input[type="email"], input[type="password"], select, textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #a9b5c6;
+    border-radius: 5px;
+    color: #253247;
+    background: #fff;
+}
+input::placeholder, textarea::placeholder { color: #68758a; opacity: 1; }
+textarea { display: block; resize: vertical; min-height: 140px; }
+input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible {
+    outline: 3px solid #a8cdfb;
+    outline-offset: 2px;
+    border-color: #1f4f91;
+}
+fieldset { border: 0; margin: 0 0 20px; padding: 0; min-width: 0; }
+legend { font-weight: 500; padding: 0; margin-bottom: 8px; }
+.radio-options { display: flex; flex-direction: column; gap: 8px; }
+.choice { display: flex; align-items: flex-start; gap: 9px; cursor: pointer; }
+.choice input { flex-shrink: 0; width: 18px; height: 18px; margin: 4px 0 0; accent-color: #1f4f91; }
+input[type="file"] { display: block; width: 100%; font-size: 14px; }
+input[type="file"]::file-selector-button { background: #edf2f8; border: 1px solid #a9b5c6; border-radius: 4px; padding: 9px 12px; margin-right: 10px; color: #253247; cursor: pointer; }
+.consent { margin-top: 6px; }
+.submit-button { border: 0; cursor: pointer; margin-top: 20px; width: 100%; }
+.demo-note { font-size: 13px; line-height: 1.5; color: #526076; margin: 16px 0 0; }
+nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+
+/* Форма входа по центру, фотография на весь экран */
+.login-page {
+    min-height: 100vh;
+    background-color: #18273f;
+    background-image: linear-gradient(rgba(12, 26, 47, 0.6), rgba(12, 26, 47, 0.6)), url("programming-desk.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.login-main { min-height: 100vh; min-height: 100svh; display: flex; justify-content: center; align-items: center; padding: 28px 18px; }
+.login-card { width: 100%; max-width: 410px; }
+.back-link { display: inline-block; font-size: 14px; margin-bottom: 24px; }
+.secondary-link { display: block; text-align: center; margin-top: 22px; font-size: 14px; }
+@media (max-width: 700px) {
+    .form-card { padding: 24px 20px; }
+    .feedback-main { padding-top: 24px; padding-bottom: 24px; }
+    .form-card h1 { font-size: 27px; }
+}
