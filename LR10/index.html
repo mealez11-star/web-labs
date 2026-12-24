@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ЛР10 — Сокольников Иван Николаевич, 251-361</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="header-inner">
+        <img class="logo" src="images/polytech-logo.svg" width="200" height="66" alt="Московский Политех">
+        <div class="student">
+            <p>Сокольников Иван Николаевич · 251-361</p>
+            <p>Лабораторная работа №10</p>
+        </div>
+    </div>
+</header>
+<main class="container">
+    <div class="intro">
+        <p class="eyebrow">Работа со строками в PHP</p>
+        <h1>Анализ текста</h1>
+        <p>Подсчёт символов, слов и повторений в русском и английском тексте.</p>
+    </div>
+    <section class="panel" aria-labelledby="input-title">
+        <div class="section-heading">
+            <h2 id="input-title">Текст для анализа</h2>
+            <span class="tag">UTF-8</span>
+        </div>
+        <form action="result.php" method="post" accept-charset="UTF-8">
+            <label for="data">Введите или вставьте текст</label>
+            <textarea id="data" name="data" rows="12" placeholder="Например: Привет, мир! Hello, world! 2026"></textarea>
+            <p class="hint">Пробелы и переносы строк тоже учитываются при подсчёте символов.</p>
+            <button type="submit">Анализировать</button>
+        </form>
+    </section>
+    <section class="about" aria-labelledby="about-title">
+        <h2 id="about-title">Что покажет анализ</h2>
+        <p>Количество букв, строчных и заглавных букв, цифр, знаков препинания и слов. Отдельные таблицы покажут, сколько раз встретились каждый символ и каждое слово.</p>
+        <p>Повторения считаются без учёта регистра. Слово — последовательность букв и/или цифр; пробелы и знаки препинания разделяют слова.</p>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="footer-inner"><span>ЛР10 · Анализ текста</span><span>PHP · UTF-8</span></div>
+</footer>
+</body>
+</html>

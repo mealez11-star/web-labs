@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #111; background: #f0f2f4; font: 16px/1.6 Arial, sans-serif; }
+.site-header, .site-footer { color: #fff; background: #192b3d; }
+.header-inner, .footer-inner { max-width: 1120px; margin: 0 auto; padding: 22px 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.logo { width: 200px; height: 66px; object-fit: contain; padding: 8px 12px; background: #fff; border-radius: 5px; }
+.student { text-align: right; font-size: 14px; }
+.student p { margin: 2px 0; }
+.container { max-width: 1120px; margin: 0 auto; padding: 42px 28px 120px; }
+h1, h2, p { margin-top: 0; }
+h1 { margin-bottom: 12px; font-size: 36px; line-height: 1.2; }
+h2 { margin-bottom: 16px; font-size: 21px; line-height: 1.35; }
+.eyebrow { color: #275f88; text-transform: uppercase; letter-spacing: .08em; font-size: 12px; font-weight: 700; margin-bottom: 12px; }
+.intro > p:last-child { color: #4a535c; margin-bottom: 30px; }
+.panel { background: #fff; border: 1px solid #d5dce2; border-radius: 6px; padding: 26px; margin-bottom: 26px; min-width: 0; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 18px; }
+.section-heading h2 { margin: 0; }
+.tag { color: #275f88; background: #eaf1f6; padding: 3px 10px; border-radius: 4px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+label { display: block; margin-bottom: 10px; font-weight: 700; font-size: 14px; }
+textarea { display: block; width: 100%; min-height: 280px; resize: vertical; padding: 16px; color: #111; background: #fbfcfd; border: 1px solid #a8b2bd; border-radius: 4px; font: inherit; }
+textarea::placeholder { color: #737e88; }
+textarea:focus-visible, .button:focus-visible, button:focus-visible { outline: 3px solid #e09d26; outline-offset: 3px; }
+.hint { color: #515a63; font-size: 13px; margin-top: 12px; margin-bottom: 18px; }
+.button, button { display: inline-block; padding: 11px 22px; background: #20567d; color: #fff; border: 1px solid #20567d; border-radius: 4px; cursor: pointer; font: inherit; font-weight: 700; text-decoration: none; }
+.button:hover, button:hover { background: #173f5c; border-color: #173f5c; }
+.about { max-width: 860px; color: #515a63; }
+.about h2 { color: #111; font-size: 18px; margin-top: 28px; }
+.about p { font-size: 14px; }
+.source-text { color: #18577b; font-style: italic; white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 4; padding: 18px; background: #edf4f8; border-left: 3px solid #275f88; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-variant-numeric: tabular-nums; background: #fff; }
+caption { text-align: left; padding-bottom: 10px; font-size: 14px; color: #515a63; }
+th, td { padding: 10px 14px; border: 1px solid #222; text-align: left; overflow-wrap: anywhere; }
+thead th { background: #dfe7ed; font-size: 14px; }
+tbody tr:nth-child(even) { background: #f5f8fa; }
+tbody th { font-weight: 400; }
+td:last-child { width: 30%; }
+.summary-table th:first-child { width: 75%; }
+.frequency-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.symbol-cell { font-family: Consolas, monospace; }
+.empty-state { padding: 38px 26px; }
+.error-message { color: #9c2735; font-size: 21px; font-weight: 700; margin-bottom: 24px; }
+.site-footer { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; }
+.footer-inner { padding-top: 14px; padding-bottom: 14px; font-size: 13px; }
+@media (max-width: 700px) {
+    .header-inner { flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px; }
+    .student { text-align: left; }
+    .container { padding: 28px 20px 120px; }
+    h1 { font-size: 29px; }
+    h2 { font-size: 20px; }
+    .panel { padding: 18px; margin-bottom: 20px; }
+    textarea { min-height: 250px; padding: 12px; }
+    .button, button { width: 100%; text-align: center; }
+    .frequency-grid { grid-template-columns: 1fr; gap: 0; }
+    th, td { padding: 9px 10px; font-size: 14px; }
+    .summary-table th:first-child { width: 65%; }
+    .footer-inner { padding: 12px 20px; font-size: 12px; }
+}
